@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ÂMAGO | Emagrecimento Inteligente</title>
+    <!-- Google Fonts: Montserrat -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Montserrat', 'sans-serif'],
+                    },
+                    colors: {
+                        brandDark: '#334155', // Cinza grafite da logo
+                        brandTeal: '#06b6d4', // Ciano da base do coração
+                        brandLime: '#84cc16', // Verde Lima do topo da seta
+                        secondary: '#F8FAFC',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Montserrat', sans-serif; scroll-behavior: smooth; }
+        
+        .logo-gradient-text {
+            background: linear-gradient(to top right, #06b6d4, #84cc16);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .btn-gradient {
+            background: linear-gradient(135deg, #06b6d4 0%, #84cc16 100%);
+            transition: all 0.3s ease;
+        }
+
+        .btn-gradient:hover {
+            filter: brightness(1.1);
+            transform: translateY(-2px);
+        }
+
+        .hero-bg {
+            background: radial-gradient(circle at top right, rgba(132, 204, 22, 0.15), transparent),
+                        radial-gradient(circle at bottom left, rgba(6, 182, 212, 0.15), transparent),
+                        #ffffff;
+        }
+
+        .accordion-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease-out;
+        }
+        .active .accordion-content {
+            max-height: 200px;
+        }
+        .active svg {
+            transform: rotate(180deg);
+        }
+    </style>
+</head>
+<body class="bg-white text-brandDark overflow-x-hidden">
+
+    <!-- HEADER / LOGO -->
+    <header class="py-8 px-6 flex justify-center">
+        <!-- Substitua 'LOGO_PATH' pelo caminho real da sua imagem -->
+        <div class="flex flex-col items-center">
+            <img src="LOGO ÂMAGO APP SEM FUNDO.jpg" alt="Âmago Logo" class="h-32 md:h-48 mb-2" onerror="this.style.display='none'; document.getElementById('logo-fallback').style.display='block'">
+            <div id="logo-fallback" class="hidden text-center">
+                 <span class="text-3xl font-black tracking-tighter logo-gradient-text">ÂMAGO APP</span>
+                 <p class="text-xs text-slate-400 uppercase tracking-widest">Emagrecimento Inteligente</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero-bg py-16 px-6 md:py-24 flex flex-col items-center text-center">
+        <div class="max-w-4xl mx-auto">
+            <h1 class="text-4xl md:text-6xl font-extrabold leading-tight mb-6 text-brandDark">
+                O App de Emagrecimento Inteligente
+            </h1>
+            <p class="text-xl md:text-2xl font-light text-slate-600 mb-8 max-w-2xl mx-auto">
+                Já tentou de tudo e seu corpo não responde? 
+                <span class="block mt-4 font-semibold text-brandDark italic underline decoration-brandTeal">Descubra como regular o ambiente metabólico que influencia seu peso.</span>
+            </p>
+            <p class="text-lg text-brandTeal font-bold mb-10">
+                "Antes de emagrecer por fora, emagreça por dentro."
+            </p>
+            <a href="#investimento" class="inline-block btn-gradient text-white font-black py-5 px-12 rounded-2xl text-lg shadow-xl shadow-brandTeal/20">
+                QUERO COMEÇAR NO ÂMAGO AGORA
+            </a>
+        </div>
+    </section>
+
+    <!-- BLOCOS DE ENTREGA (Bloco Claro com Detalhes) -->
+    <section class="py-20 px-6 bg-white">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-16">O que você vai desbloquear dentro do <span class="logo-gradient-text">ÂMAGO</span>:</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Card 1 -->
+                <div class="p-8 border-b-4 border-brandTeal rounded-2xl bg-slate-50 shadow-sm">
+                    <div class="bg-white w-12 h-12 rounded-lg flex items-center justify-center shadow-sm mb-6 text-2xl">🗺️</div>
+                    <h3 class="text-xl font-bold mb-3 text-brandDark">Mapa do Ambiente Metabólico</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">Entenda por que seu corpo pode estar em modo de armazenamento — mesmo quando você come menos.</p>
+                </div>
+                <!-- Card 2 -->
+                <div class="p-8 border-b-4 border-brandTeal rounded-2xl bg-slate-50 shadow-sm">
+                    <div class="bg-white w-12 h-12 rounded-lg flex items-center justify-center shadow-sm mb-6 text-2xl">🧬</div>
+                    <h3 class="text-xl font-bold mb-3 text-brandDark">Ecossistema Intestinal Estratégico</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">Descubra como a microbiota influencia saciedade, inflamação e resposta metabólica.</p>
+                </div>
+                <!-- Card 3 -->
+                <div class="p-8 border-b-4 border-brandTeal rounded-2xl bg-slate-50 shadow-sm">
+                    <div class="bg-white w-12 h-12 rounded-lg flex items-center justify-center shadow-sm mb-6 text-2xl">📉</div>
+                    <h3 class="text-xl font-bold mb-3 text-brandDark">Controle Inteligente da Insulina</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">Aprenda a reduzir picos glicêmicos que mantêm o corpo travado.</p>
+                </div>
+                <!-- Card 4 -->
+                <div class="p-8 border-b-4 border-brandLime rounded-2xl bg-slate-50 shadow-sm">
+                    <div class="bg-white w-12 h-12 rounded-lg flex items-center justify-center shadow-sm mb-6 text-2xl">🔥</div>
+                    <h3 class="text-xl font-bold mb-3 text-brandDark">Estratégia Anti-Inflamação Silenciosa</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">Ajustes simples que reduzem o “freio invisível” do metabolismo.</p>
+                </div>
+                <!-- Card 5 -->
+                <div class="p-8 border-b-4 border-brandLime rounded-2xl bg-slate-50 shadow-sm">
+                    <div class="bg-white w-12 h-12 rounded-lg flex items-center justify-center shadow-sm mb-6 text-2xl">📋</div>
+                    <h3 class="text-xl font-bold mb-3 text-brandDark">Plano de Aplicação Estruturado</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">Checklist simples, organizado dentro do app, mesmo para rotina corrida.</p>
+                </div>
+                <!-- Card 6 -->
+                <div class="p-8 border-b-4 border-brandLime rounded-2xl bg-brandLime/5 shadow-sm">
+                    <div class="bg-brandLime w-12 h-12 rounded-lg flex items-center justify-center shadow-sm mb-6 text-2xl">🤖</div>
+                    <h3 class="text-xl font-bold mb-3 text-brandDark">Assistente Inteligente ÂMAGO</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">Um guia interativo treinado no método para orientar você durante o processo sem confusão.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MECANISMO (Bloco Grafite) -->
+    <section class="py-20 px-6 bg-brandDark text-white">
+        <div class="max-w-3xl mx-auto text-center">
+            <h2 class="text-2xl md:text-4xl font-bold mb-10 leading-tight">Você não está acima do peso por falta de força.</h2>
+            <div class="space-y-8 text-lg text-slate-300">
+                <p>Durante anos disseram que emagrecer é apenas “comer menos”.</p>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-left">
+                    <div class="bg-white/5 p-6 rounded-xl border border-white/10">
+                        <p class="text-white font-bold mb-2">A Pergunta:</p>
+                        <p class="text-sm italic text-slate-400">"Por que duas pessoas comem parecido e têm resultados opostos?"</p>
+                    </div>
+                    <div class="bg-white/5 p-6 rounded-xl border border-white/10 text-brandTeal">
+                        <p class="font-bold mb-2 text-brandLime">A Resposta:</p>
+                        <p class="text-sm font-semibold">Não é matemática. É biologia. É o seu ambiente interno.</p>
+                    </div>
+                </div>
+                <p class="bg-white/10 p-4 rounded-lg text-brandLime font-bold">Se o terreno está errado, o resultado nunca vem.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- O QUE É O ÂMAGO (Bloco Detalhado) -->
+    <section class="py-24 px-6 bg-white">
+        <div class="max-w-5xl mx-auto">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <div class="order-2 lg:order-1">
+                    <h2 class="text-4xl font-black mb-6">O ÂMAGO não é uma dieta.</h2>
+                    <p class="text-lg text-slate-500 mb-8">É um sistema organizado focado em três pilares biológicos:</p>
+                    <div class="space-y-6">
+                        <div class="flex items-center space-x-4 group">
+                            <span class="w-10 h-10 rounded-full bg-brandTeal/10 flex items-center justify-center text-brandTeal group-hover:bg-brandTeal group-hover:text-white transition-colors">1</span>
+                            <span class="text-xl font-bold">Ajustar sinais metabólicos</span>
+                        </div>
+                        <div class="flex items-center space-x-4 group">
+                            <span class="w-10 h-10 rounded-full bg-brandTeal/10 flex items-center justify-center text-brandTeal group-hover:bg-brandTeal group-hover:text-white transition-colors">2</span>
+                            <span class="text-xl font-bold">Reorganizar o ambiente intestinal</span>
+                        </div>
+                        <div class="flex items-center space-x-4 group">
+                            <span class="w-10 h-10 rounded-full bg-brandTeal/10 flex items-center justify-center text-brandTeal group-hover:bg-brandTeal group-hover:text-white transition-colors">3</span>
+                            <span class="text-xl font-bold">Facilitar o emagrecimento real</span>
+                        </div>
+                    </div>
+                    <p class="mt-12 p-6 bg-slate-50 border-l-4 border-brandLime font-medium italic text-brandDark">
+                        "Você não vai brigar com o corpo. Vai trabalhar com ele."
+                    </p>
+                </div>
+                <div class="order-1 lg:order-2">
+                    <div class="relative bg-slate-100 rounded-[3rem] p-4 flex items-center justify-center overflow-hidden aspect-square shadow-inner">
+                        <div class="absolute inset-0 opacity-10" style="background-image: radial-gradient(#06b6d4 1px, transparent 1px); background-size: 20px 20px;"></div>
+                        <div class="text-center relative z-10">
+                            <img src="LOGO ÂMAGO APP SEM FUNDO.jpg" class="w-32 opacity-20 grayscale mb-4 mx-auto" alt="">
+                            <div class="text-6xl mb-4">📱</div>
+                            <span class="font-bold text-slate-400 uppercase tracking-widest text-xs">Visualização do App</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PARA QUEM É -->
+    <section class="py-20 px-6 bg-slate-50">
+        <div class="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12">
+            <div class="bg-white p-10 rounded-3xl shadow-sm border border-slate-100">
+                <h3 class="text-2xl font-black mb-8 logo-gradient-text">Para quem é:</h3>
+                <ul class="space-y-4 text-slate-700">
+                    <li class="flex items-start space-x-3">
+                        <span class="text-brandTeal mt-1">●</span>
+                        <span>Pessoas que já tentaram várias dietas</span>
+                    </li>
+                    <li class="flex items-start space-x-3">
+                        <span class="text-brandTeal mt-1">●</span>
+                        <span>Quem sente inchaço frequente</span>
+                    </li>
+                    <li class="flex items-start space-x-3">
+                        <span class="text-brandTeal mt-1">●</span>
+                        <span>Quem vive com fome ou compulsão</span>
+                    </li>
+                    <li class="flex items-start space-x-3">
+                        <span class="text-brandTeal mt-1">●</span>
+                        <span>Quem suspeita de desregulação interna</span>
+                    </li>
+                    <li class="flex items-start space-x-3">
+                        <span class="text-brandTeal mt-1">●</span>
+                        <span>Quem busca estrutura real, não mágica</span>
+                    </li>
+                </ul>
+            </div>
+            <div class="bg-brandDark p-10 rounded-3xl text-white shadow-xl">
+                <h3 class="text-2xl font-black mb-8 text-brandLime">O que esperar:</h3>
+                <div class="space-y-6">
+                    <div class="flex items-center space-x-4 border-b border-white/5 pb-4">
+                        <span class="text-brandLime font-black text-2xl">01</span>
+                        <p class="font-medium">Redução gradual de inchaço</p>
+                    </div>
+                    <div class="flex items-center space-x-4 border-b border-white/5 pb-4">
+                        <span class="text-brandLime font-black text-2xl">02</span>
+                        <p class="font-medium">Melhor organização alimentar</p>
+                    </div>
+                    <div class="flex items-center space-x-4 border-b border-white/5 pb-4">
+                        <span class="text-brandLime font-black text-2xl">03</span>
+                        <p class="font-medium">Ambiente metabólico favorável</p>
+                    </div>
+                    <div class="flex items-center space-x-4">
+                        <span class="text-brandLime font-black text-2xl">04</span>
+                        <p class="font-medium">Clareza sobre seu corpo</p>
+                    </div>
+                </div>
+                <p class="mt-8 text-xs text-slate-400 italic text-center uppercase tracking-widest">(Sem promessas irreais)</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- INVESTIMENTO -->
+    <section id="investimento" class="py-24 px-6 bg-white flex flex-col items-center">
+        <div class="max-w-3xl mx-auto text-center">
+            <h2 class="text-4xl md:text-5xl font-black mb-8 text-brandDark">Acesso ao ÂMAGO</h2>
+            <p class="text-lg text-slate-500 mb-12">
+                Comece hoje a regular seu metabolismo com o App por um valor promocional.
+            </p>
+            
+            <div class="bg-white p-12 rounded-[3rem] shadow-2xl shadow-brandTeal/10 border-2 border-slate-50 relative overflow-hidden">
+                <div class="absolute top-0 right-0 p-8">
+                    <div class="bg-brandLime text-white text-[10px] font-black py-1 px-3 rounded-full uppercase">Oferta Única</div>
+                </div>
+                
+                <p class="text-slate-400 text-sm font-bold uppercase mb-4">Investimento</p>
+                <div class="flex items-center justify-center mb-4">
+                    <span class="text-2xl font-bold text-slate-400 mr-2">R$</span>
+                    <span class="text-9xl font-black text-brandDark tracking-tighter">47</span>
+                </div>
+                
+                <a href="#" class="btn-gradient block text-white font-black py-6 px-12 rounded-3xl text-2xl mb-8 shadow-xl shadow-brandTeal/30">
+                    QUERO COMEÇAR AGORA
+                </a>
+
+                <div class="text-left bg-slate-50 p-6 rounded-2xl">
+                    <h4 class="font-bold text-brandDark mb-3">Você está adquirindo:</h4>
+                    <p class="text-sm text-slate-600 leading-relaxed italic border-l-2 border-brandTeal pl-4">
+                        Um sistema estruturado para regular o ambiente metabólico que influencia seu peso.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="py-20 px-6 bg-slate-50">
+        <div class="max-w-3xl mx-auto">
+            <h2 class="text-3xl font-bold text-center mb-12">FAQ</h2>
+            <div class="space-y-4">
+                <!-- Item 1 -->
+                <div class="bg-white rounded-2xl accordion-item shadow-sm">
+                    <button onclick="toggleAccordion(this)" class="w-full text-left p-6 font-bold flex justify-between items-center hover:text-brandTeal transition-colors">
+                        Preciso usar probióticos?
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div class="accordion-content">
+                        <p class="p-6 text-slate-600 pt-0">Não obrigatoriamente. O método prioriza organização alimentar. A modulação é estratégica, não obrigatória.</p>
+                    </div>
+                </div>
+                <!-- Item 2 -->
+                <div class="bg-white rounded-2xl accordion-item shadow-sm">
+                    <button onclick="toggleAccordion(this)" class="w-full text-left p-6 font-bold flex justify-between items-center hover:text-brandTeal transition-colors">
+                        Substitui acompanhamento médico?
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div class="accordion-content">
+                        <p class="p-6 text-slate-600 pt-0">Não. O conteúdo é educativo e não substitui orientação profissional.</p>
+                    </div>
+                </div>
+                <!-- Item 3 -->
+                <div class="bg-white rounded-2xl accordion-item shadow-sm">
+                    <button onclick="toggleAccordion(this)" class="w-full text-left p-6 font-bold flex justify-between items-center hover:text-brandTeal transition-colors">
+                        Quanto tempo por dia?
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div class="accordion-content">
+                        <p class="p-6 text-slate-600 pt-0">Menos de 30 minutos para aplicação prática dentro do app.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-12 text-center p-8 bg-brandLime/10 rounded-3xl border border-brandLime/20">
+                <span class="text-3xl mb-4 block">🛡️</span>
+                <p class="text-brandDark font-black">Garantia de 7 Dias</p>
+                <p class="text-sm text-slate-600">Fique satisfeito ou peça seu reembolso integral.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="py-12 px-6 bg-brandDark text-slate-500 text-xs text-center">
+        <div class="max-w-4xl mx-auto space-y-4">
+            <span class="text-xl font-black logo-gradient-text">ÂMAGO</span>
+            <p>© 2024 Todos os direitos reservados. Resultados variam conforme o organismo.</p>
+        </div>
+    </footer>
+
+    <script>
+        function toggleAccordion(element) {
+            const item = element.parentElement;
+            const isActive = item.classList.contains('active');
+            document.querySelectorAll('.accordion-item').forEach(el => el.classList.remove('active'));
+            if (!isActive) item.classList.add('active');
+        }
+    </script>
+</body>
+</html>
